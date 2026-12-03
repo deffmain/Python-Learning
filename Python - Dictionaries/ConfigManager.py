@@ -11,8 +11,6 @@ Funções praticadas:
 - view_settings()  → dicionário vazio (not settings) devolve 'No settings available.'; senão
                      monta a lista com .items(), key.capitalize() e join() numa
                      expressão geradora, uma configuração por linha
-
-Dados de teste: o dicionário test_settings (Theme, Notifications e Volume).
 """
 
 
@@ -56,10 +54,3 @@ def view_settings(settings):
     return "Current User Settings:\n"+"\n".join(
         f'{key.capitalize()}: {value}' for key, value in settings.items()
     )+"\n"
-
-
-test_settings = {
-    'Theme': 'dark',
-    'Notifications': 'enabled',
-    'Volume': 'high'
-}
