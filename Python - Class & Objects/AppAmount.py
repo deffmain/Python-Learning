@@ -92,7 +92,10 @@ def create_spend_chart(categories):
         return total_spent
     
     def individual_spent_percent(category):
-        return (calculate_single_spend(category)/calculate_spent(categories) * 100) // 10 * 10
+        total = calculate_spent(categories)
+        if total == 0:
+            return 0
+        return (calculate_single_spend(category) / total * 100) // 10 * 10
     
     
     lines = []
